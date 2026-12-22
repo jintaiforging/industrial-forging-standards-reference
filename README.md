@@ -39,6 +39,16 @@ For full manufacturing & export specifications, see [Forged Flanges Manufacturer
 | **EN 1092-1** | DN10 – DN4000 | PN6 – PN420 | Type 11 (Weld Neck), Type 05 (Blind), Type 01 (Plate), Type 02 (Loose) |
 | **Custom OEM Drawings** | OD `150 mm` – `5,000 mm` | Project-specific | Wind tower flanges, tube sheets, pressure vessel girth flanges |
 
+
+
+### Interactive Flange Dimensions, P-T Ratings & Product Specs (Updated Dec 2026)
+
+- [EN 1092-1 Flange Dimensions & Weight Chart (PN10–PN40)](https://jintaiforging.com/en-1092-1-flange-dimensions-weight-chart) — Interactive Type 11 Weld Neck & Type 05 Blind dimensions, bolt circles, and weights (DN15–DN1200)
+- [ASME B16.5 Pressure-Temperature Ratings & Stud Bolt Chart](https://jintaiforging.com/asme-b16-5-pressure-temperature-rating-bolt-chart) — Class 150–2500 P-T ratings for A105/LF2, F11/F22, F304 & F316L plus RF/RTJ stud bolt lengths
+- [Forged Weld Neck Flanges (ASME B16.5 / B16.47)](https://jintaiforging.com/products/weld-neck-flanges) — Schedule 40/80/40S bore matching, bevels, and EN 10204 3.1/3.2 inspection
+- [Forged Blind Flanges (ASME B16.5 / B16.47)](https://jintaiforging.com/products/blind-flanges) — Thick-section forged blind flanges with UT & positive isolation specs
+- [ASME B16.48 Figure-8 Blind Flanges (Spectacle Blinds)](https://jintaiforging.com/products/figure-8-blind-flange) — Serrated RF & RTJ grooved spectacle blinds, paddle blinds, and spacers
+
 ---
 
 ## 3. Seamless Rolled Ring vs. Open-Die Forging Selection Guide
