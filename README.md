@@ -78,3 +78,14 @@ For full manufacturing & export specifications, see [Forged Flanges Manufacturer
 - **Email:** lzjtjxsb@163.com
 - **Phone / WhatsApp:** +86 19893136081
 - **Entity Profiles:** [Crunchbase](https://www.crunchbase.com/organization/lanzhou-jintai-forge-tech-co-ltd) · [Wikidata (Q142418014)](https://www.wikidata.org/wiki/Q142418014)
+---
+
+### Updated Engineering Tables & Guides (December 2026)
+
+- [EN 1092-1 PN10–PN40 Flange Dimensions & CSV Chart (with PN10 vs PN16 Bolt Comparison)](https://jintaiforging.com/en-1092-1-flange-dimensions-weight-chart)
+- [EN 10204 3.1 vs. 3.2 MTC Comparison & 8-Point Pre-Shipment Audit Checklist](https://jintaiforging.com/insights/en-10204-3-1-vs-3-2-mill-test-certificates-forging-export)
+- [ASTM A105 vs. A105N vs. A350 LF2 Global Equivalents (P250GH, 16MnD) & A181 Comparison](https://jintaiforging.com/insights/astm-a105-vs-a105n-a350-lf2-carbon-steel-forging-guide)
+- [ASME B16.48 Figure-8 Spectacle Blind Dimensions & Weight Table (Class 150–600)](https://jintaiforging.com/products/figure-8-blind-flange)
+- [ASME SA-266 Gr.2/Gr.4 Boiler Tube Sheet Material Chart & Calculator](https://jintaiforging.com/products/boiler-tube-sheet-forging)
+- [42CrMo / 42CrMo4 Q+T Port Crane & Slewing Bearing Ring Specifications](https://jintaiforging.com/products/slewing-bearing-gear-blanks)
+- [Nahtlos gewalzte Ringe (Ringwalzen bis Ø 7.000 mm — DE Reference)](https://jintaiforging.com/de/rolled-ring-forgings)
